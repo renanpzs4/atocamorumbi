@@ -1,29 +1,48 @@
-export default function ATocaSite() { return ( <div className="min-h-screen bg-black text-white font-sans overflow-hidden"> {/* Background */} <div className="absolute inset-0 bg-gradient-to-br from-red-950 via-black to-orange-950 opacity-90"></div>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-{/* Content */}
-  <div className="relative z-10 flex flex-col items-center px-6 py-10">
-    {/* Logo */}
+  <title>A TOCA</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #000000, #111111);
+    }
+  </style>
+</head>
+
+<body class="min-h-screen text-white">
+
+  <div class="relative z-10 flex flex-col items-center px-6 py-10">
+
+    <!-- Logo -->
     <img
-      src="/logo-atoca.png"
-      alt="AToca Logo"
-      className="w-48 md:w-64 rounded-3xl shadow-2xl mb-6"
+      src="logo.jpeg"
+      alt="A TOCA Logo"
+      class="w-48 md:w-64 rounded-3xl shadow-2xl mb-6"
     />
 
-    {/* Title */}
-    <h1 className="text-5xl md:text-7xl font-extrabold text-center bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent drop-shadow-lg">
+    <!-- Title -->
+    <h1 class="text-5xl md:text-7xl font-extrabold text-center bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent drop-shadow-lg">
       A TOCA
     </h1>
 
-    <p className="text-gray-300 text-center mt-4 text-lg md:text-xl max-w-xl">
+    <!-- Description -->
+    <p class="text-gray-300 text-center mt-4 text-lg md:text-xl max-w-xl">
       Lanches naturais, tapiocas, churros, açaí e muito mais 🍔🌮🍫
     </p>
 
-    {/* Buttons */}
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-2xl mt-10">
+    <!-- Buttons -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-2xl mt-10">
+
       <a
         href="https://cardapio.ai/a-toca"
         target="_blank"
-        className="bg-orange-500 hover:bg-orange-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+        class="bg-orange-500 hover:bg-orange-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
       >
         📋 Cardápio Digital
       </a>
@@ -31,15 +50,15 @@ export default function ATocaSite() { return ( <div className="min-h-screen bg-b
       <a
         href="https://wa.me/5511939231984"
         target="_blank"
-        className="bg-green-500 hover:bg-green-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+        class="bg-green-500 hover:bg-green-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
       >
         💬 WhatsApp
       </a>
 
       <a
-        href="https://www.instagram.com/atocamorumbi?igsh=MW9pNWlicmY0anoyNw=="
+        href="https://www.instagram.com/atocamorumbi"
         target="_blank"
-        className="bg-pink-500 hover:bg-pink-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+        class="bg-pink-500 hover:bg-pink-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
       >
         📸 Instagram
       </a>
@@ -47,7 +66,7 @@ export default function ATocaSite() { return ( <div className="min-h-screen bg-b
       <a
         href="https://url-eu.mykeeta.com/5dS9u4Mz"
         target="_blank"
-        className="bg-yellow-500 hover:bg-yellow-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+        class="bg-yellow-500 hover:bg-yellow-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
       >
         🛵 Keeta
       </a>
@@ -55,26 +74,31 @@ export default function ATocaSite() { return ( <div className="min-h-screen bg-b
       <a
         href="https://oia.99app.com/dlp9/Eeevjo?share_media=WHATSAPP"
         target="_blank"
-        className="bg-red-500 hover:bg-red-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+        class="bg-red-500 hover:bg-red-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
       >
         🍔 99Food
       </a>
 
       <a
-        href="https://www.ifood.com.br/delivery/sao-paulo-sp/a-toca-paraisopolis/bb12d193-7240-4da9-a65f-b65eabbe8c36?UTM_Medium=share"
+        href="https://www.ifood.com.br/delivery/sao-paulo-sp/a-toca-paraisopolis/bb12d193-7240-4da9-a65f-b65eabbe8c36"
         target="_blank"
-        className="bg-red-700 hover:bg-red-600 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+        class="bg-red-700 hover:bg-red-600 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
       >
         🧡 iFood
       </a>
+
     </div>
 
-    {/* Footer */}
-    <div className="mt-14 text-center text-gray-400 text-sm">
+    <!-- Footer -->
+    <div class="mt-14 text-center text-gray-400 text-sm">
       <p>© 2026 A TOCA • Todos os direitos reservados</p>
-      <p className="mt-2">Desenvolvido para uma experiência moderna de delivery 🚀</p>
-    </div>
-  </div>
-</div>
 
-) }
+      <p class="mt-2">
+        Desenvolvido para uma experiência moderna de delivery 🚀
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
