@@ -1,137 +1,80 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A TOCA | Açaí, Churros e Tapioca</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+export default function ATocaSite() { return ( <div className="min-h-screen bg-black text-white font-sans overflow-hidden"> {/* Background */} <div className="absolute inset-0 bg-gradient-to-br from-red-950 via-black to-orange-950 opacity-90"></div>
 
-        body {
-            background-color: #f8f5fc;
-            color: #333;
-            text-align: center;
-        }
+{/* Content */}
+  <div className="relative z-10 flex flex-col items-center px-6 py-10">
+    {/* Logo */}
+    <img
+      src="/logo-atoca.png"
+      alt="AToca Logo"
+      className="w-48 md:w-64 rounded-3xl shadow-2xl mb-6"
+    />
 
-        header {
-            background-color: #5B2182;
-            padding: 20px 15px;
-        }
+    {/* Title */}
+    <h1 className="text-5xl md:text-7xl font-extrabold text-center bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent drop-shadow-lg">
+      A TOCA
+    </h1>
 
-        .logo {
-            max-width: 180px;
-            margin: 0 auto 10px;
-        }
+    <p className="text-gray-300 text-center mt-4 text-lg md:text-xl max-w-xl">
+      Lanches naturais, tapiocas, churros, açaí e muito mais 🍔🌮🍫
+    </p>
 
-        header h1 {
-            color: #fff;
-            font-size: 22px;
-            margin-bottom: 5px;
-        }
+    {/* Buttons */}
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-2xl mt-10">
+      <a
+        href="https://cardapio.ai/a-toca"
+        target="_blank"
+        className="bg-orange-500 hover:bg-orange-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+      >
+        📋 Cardápio Digital
+      </a>
 
-        header p {
-            color: #e0d4f0;
-            font-size: 14px;
-        }
+      <a
+        href="https://wa.me/5511939231984"
+        target="_blank"
+        className="bg-green-500 hover:bg-green-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+      >
+        💬 WhatsApp
+      </a>
 
-        .promo {
-            background-color: #9333EA;
-            color: #fff;
-            padding: 20px 15px;
-            margin: 15px;
-            border-radius: 12px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
+      <a
+        href="https://www.instagram.com/atocamorumbi?igsh=MW9pNWlicmY0anoyNw=="
+        target="_blank"
+        className="bg-pink-500 hover:bg-pink-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+      >
+        📸 Instagram
+      </a>
 
-        .promo h2 {
-            font-size: 18px;
-            margin-bottom: 8px;
-        }
+      <a
+        href="https://url-eu.mykeeta.com/5dS9u4Mz"
+        target="_blank"
+        className="bg-yellow-500 hover:bg-yellow-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+      >
+        🛵 Keeta
+      </a>
 
-        .promo .preco {
-            font-size: 24px;
-            font-weight: bold;
-        }
+      <a
+        href="https://oia.99app.com/dlp9/Eeevjo?share_media=WHATSAPP"
+        target="_blank"
+        className="bg-red-500 hover:bg-red-400 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+      >
+        🍔 99Food
+      </a>
 
-        .container {
-            padding: 10px 15px;
-        }
-
-        .secao-titulo {
-            font-size: 17px;
-            color: #5B2182;
-            margin: 25px 0 12px;
-            font-weight: bold;
-        }
-
-        .botao {
-            display: block;
-            text-decoration: none;
-            color: #fff;
-            padding: 14px;
-            border-radius: 10px;
-            margin: 10px auto;
-            font-size: 16px;
-            font-weight: bold;
-            transition: 0.3s;
-            max-width: 400px;
-        }
-
-        .instagram { background-color: #E4405F; }
-        .whatsapp { background-color: #25D366; }
-        .cardapio { background-color: #6B21A8; }
-        .ifood { background-color: #EA1D2C; }
-        .keeta { background-color: #165DFF; }
-        .noventaenove { background-color: #FFBE00; color: #333; }
-
-        .botao:hover {
-            opacity: 0.9;
-        }
-
-        footer {
-            background-color: #5B2182;
-            color: #fff;
-            padding: 15px;
-            font-size: 13px;
-            margin-top: 30px;
-        }
-    </style>
-</head>
-<body>
-
-    <header>
-        <img src="logo.jpeg" alt="Logo A TOCA" class="logo">
-        <h1>A TOCA</h1>
-        <p>Energia • Sabor • Natural</p>
-    </header>
-
-    <section class="promo">
-        <h2>🔥 PROMOÇÃO DO DIA 🔥<br>Suco de Melancia + Tapioca com Ovo</h2>
-        <p class="preco">R$ 15,99</p>
-    </section>
-
-    <div class="container">
-        <h2 class="secao-titulo">📌 ACESSE NOSSO CARDÁPIO</h2>
-        <a href="https://cardapio.ai/a-toca" target="_blank" class="botao cardapio">Ver Cardápio Completo</a>
-
-        <h2 class="secao-titulo">📱 REDES SOCIAIS E CONTATO</h2>
-        <a href="https://www.instagram.com/atocamorumbi?igsh=MW9pNWlicmY0anoyNw==" target="_blank" class="botao instagram">Instagram</a>
-        <a href="https://wa.me/5511939231984" target="_blank" class="botao whatsapp">Chamar no WhatsApp</a>
-
-        <h2 class="secao-titulo">🛵 PEÇA NO SEU APP FAVORITO</h2>
-        <a href="https://oia.99app.com/dlp9/Eeevjo?share_media=WHATSAPP" target="_blank" class="botao noventaenove">99Food</a>
-        <a href="https://url-eu.mykeeta.com/Q8neudxz" target="_blank" class="botao keeta">Keeta</a>
-        <a href="https://www.ifood.com.br/delivery/sao-paulo-sp/a-toca-paraisopolis/bb12d193-7240-4da9-a65f-b65eabbe8c36?UTM_Medium=share" target="_blank" class="botao ifood">iFood</a>
+      <a
+        href="https://www.ifood.com.br/delivery/sao-paulo-sp/a-toca-paraisopolis/bb12d193-7240-4da9-a65f-b65eabbe8c36?UTM_Medium=share"
+        target="_blank"
+        className="bg-red-700 hover:bg-red-600 transition-all duration-300 rounded-2xl p-5 text-center text-xl font-bold shadow-xl hover:scale-105"
+      >
+        🧡 iFood
+      </a>
     </div>
 
-    <footer>
-        <p>© 2026 A TOCA | Açaí, Churros, Tapioca e muito mais<br>Rua Ricardo Avenarius, 188 - Paraisópolis, São Paulo - SP</p>
-    </footer>
+    {/* Footer */}
+    <div className="mt-14 text-center text-gray-400 text-sm">
+      <p>© 2026 A TOCA • Todos os direitos reservados</p>
+      <p className="mt-2">Desenvolvido para uma experiência moderna de delivery 🚀</p>
+    </div>
+  </div>
+</div>
 
-</body>
-</html>
+) }
